@@ -6,6 +6,6 @@ Welcome to the Power-Systems-Data wiki!
 
 [Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Visuals)
 
-[Worked Cases]()
+[Worked Cases](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Worked-Cases)
 
-[Examples of Phenomena]()
+[Examples of Phenomena](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Examples-of-Phenomena)
