@@ -1,0 +1,1 @@
+Example where zero power injection gives fewer real solutions than with power injection.
