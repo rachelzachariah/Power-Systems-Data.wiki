@@ -1,1 +1,1 @@
-[All susceptances equal]()
+[All susceptances equal](https://github.com/rachelzachariah/Power-Systems-Data/wiki/All-susceptances-Equal)
