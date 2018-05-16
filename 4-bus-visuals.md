@@ -1,1 +1,1 @@
-[Cyclic 4 Bus] (https://github.com/rachelzachariah/Power-Systems-Data/wiki/Cyclic-4-bus-visual)
+-[Cyclic 4 Bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Cyclic-4-bus-visual)
