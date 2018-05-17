@@ -2,4 +2,4 @@
 
 [C5 (b01=b04)](https://github.com/rachelzachariah/Power-Systems-Data/wiki/C5-with-b01=b04)
 
-complete 4-bus with b01=b02=b03
+[K4 (b01=b02=b03)](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-(b01=b02=b03))
