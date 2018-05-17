@@ -1,4 +1,4 @@
-[Back]()
+[Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-(b01=b03,-b12=b23))
 
 C6 = 256*b01^9*b02^3*b12^3*b13^4 - 512*b01^7*b02^3*b12^5*b13^4 + 256*b01^5*b02^3*b12^7*b13^4 - 256*b01^8*b02^4*b12^2*b13^5 + 512*b01^6*b02^4*b12^4*b13^5 - 256*b01^4*b02^4*b12^6*b13^5
 
