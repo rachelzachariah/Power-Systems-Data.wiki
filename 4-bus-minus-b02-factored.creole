@@ -1,3 +1,5 @@
+[Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/4-bus-minus-b02)
+
 C8 = 256*b01^8*b03^4*b12^2*b13^4*b23^2*(-(b03*b12) + b01*b23)^2*(b01*b12 - b03*b23)^2
 
 C6 = 128*b01^4*b03^2*b12*b13^2*b23*(-(b03*b12) + b01*b23)*(b01*b12 - b03*b23)*
