@@ -10,6 +10,21 @@ Complete 4 bus:
 
 16 : 756   
 
+K4 minus an edge:
+
+(Zach's)
+
+8: 0.37864133179596154
+
+10: 0.2900915752661019
+
+12: 0.3061291582889433
+
+14: 0.01727637434367883
+
+16: 0.007861560305314414
+
 4 cyle:
+
 
 [back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
