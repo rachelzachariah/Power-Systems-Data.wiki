@@ -4,5 +4,7 @@
 
 [Unfactored](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-minus-b02-unfactored)
 
+[Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4--%7Bb02%7D-Visuals)
+
 
 Note: We can transform to K4-{b13} by taking b02=b13 and b03 = b12
