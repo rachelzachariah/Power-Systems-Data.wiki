@@ -26,4 +26,20 @@ Complete 5 bus:
 
 5 cycle:
 
+16 : 9312
+
+18 : 2660
+
+20 : 2174
+
+22 : 2935
+
+24 : 2447
+
+26 : 400
+
+28 : 10
+
+30 : 6
+
 [back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
