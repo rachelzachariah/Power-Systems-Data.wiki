@@ -4,6 +4,8 @@ Welcome to the Power-Systems-Data wiki!
 
 [Discriminant Data](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Discriminant-Data)
 
+[Distributions](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Distributions-of-Number-of-Real-Roots)
+
 [Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Visuals)
 
 [Worked Cases](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Worked-Cases)
