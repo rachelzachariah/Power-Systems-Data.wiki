@@ -4,8 +4,8 @@ Empirical Distributions:
 
 [4 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/4-bus-distribution)
 
-[5 bus]()
+[5 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/5-bus-distribution)
 
-[6 bus]()
+[6 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/6-bus-distribution)
 
-[7 bus]()
+[7 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/7-bus-distribution)
