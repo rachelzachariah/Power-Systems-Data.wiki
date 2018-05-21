@@ -46,3 +46,4 @@ Complete 6 bus:
 
 78 : 1
 
+[back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
