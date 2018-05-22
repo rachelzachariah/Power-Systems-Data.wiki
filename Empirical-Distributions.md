@@ -1,4 +1,5 @@
-Empirical Distributions:
+[Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Distributions-of-Number-of-Real-Roots)
+
 
 [3 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/3-bus-distribution)
 
