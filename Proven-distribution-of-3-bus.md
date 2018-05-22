@@ -1,0 +1,1 @@
+[Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Proven-Distributions-of-Real-Solutions)
