@@ -1,4 +1,4 @@
-Complete 4 bus:
+**Complete 4 bus:**
 
 (Zach 8/17/2017)
 
@@ -12,7 +12,7 @@ Complete 4 bus:
 
 16 : 756   
 
-K4 minus an edge:
+**K4 minus an edge:**
 
 (Zach, 2/23/2018)
 
