@@ -12,7 +12,7 @@ Complete 4 bus:
 
 K4 minus an edge:
 
-(Zach's)
+(Zach, 2/23/2018)
 
 8: 0.37864133179596154
 
