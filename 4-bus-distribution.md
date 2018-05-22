@@ -26,7 +26,10 @@
 
 16: 0.007861560305314414
 
-4 cyle:
+**4 cyle:**
+(ISCAS18)
 
+8 : 69.45
+12 : 30.55
 
 [back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
