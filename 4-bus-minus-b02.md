@@ -4,7 +4,7 @@
 
 [Unfactored](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-minus-b02-unfactored)
 
-[Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4--%7Bb02%7D-Visuals)
+[Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-minus-b02-Visuals)
 
 [Invariant Transformations](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-%7Bb02%7D-polynomial-invariant-transformations)
 
