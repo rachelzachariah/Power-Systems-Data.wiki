@@ -4,4 +4,4 @@
 
 [Complete 4 Bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Complete-4-Bus)
 
-[K4 - {b02}](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4--%7Bb02%7D-Visuals)
+[K4 - {b02}](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-minus-b02-Visuals)
