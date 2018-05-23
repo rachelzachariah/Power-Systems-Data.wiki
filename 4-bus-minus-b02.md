@@ -6,5 +6,7 @@
 
 [Visuals](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4--%7Bb02%7D-Visuals)
 
+[Invariant Transformations](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-%7Bb02%7D-polynomial-invariant-transformations)
+
 
 Note: We can transform to K4-{b13} by taking b02=b13 and b03 = b12
