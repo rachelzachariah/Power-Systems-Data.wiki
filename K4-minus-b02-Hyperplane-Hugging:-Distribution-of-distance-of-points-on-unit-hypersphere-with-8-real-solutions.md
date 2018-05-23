@@ -1,4 +1,4 @@
-[Back]()
+[Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Hyperplane-Hugging)
 
 I took points (uniformly at random on the unit hypersphere) and for those with 8 real roots (of which there were 154074) I computed their distances to each of the 4 critical hyperplanes b01=b03, b01=-b03, b12=b23, b12=-b23, and recorded the smallest of those 4 distances - call it d. Here is the distribution for d. It still indicates some clustering around these planes but is not as dramatic as when we restricted to the "quadrant" with all positive coordinates (or equivalently to a "quadrant" with an even number of the first four coordinates positive) - there we had 22% within 0.001 of one of the hyperplanes - here it's only 6%. So the picture of what happens in the 16 "odd" "quadrants" is still unclear - any thoughts on that?
 All the best,
