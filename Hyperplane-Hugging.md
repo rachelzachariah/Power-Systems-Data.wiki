@@ -2,6 +2,8 @@
 
 [Number of Components](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Number-of-Components-Hyper-Plane-Hugging-K4-minus-b02)
 
+[Distribution of Distance of Points on Unit Hypersphere With 8 Real Solutions to One of 4 Hyperplanes](https://github.com/rachelzachariah/Power-Systems-Data/wiki/K4-minus-b02-Hyperplane-Hugging:-Distribution-of-distance-of-points-on-unit-hypersphere-with-8-real-solutions)
+
 In the case of K4-{b02}, the maximum number of real solutions tend to cluster around two hyperplanes: H1: b01=b03 and H2: b12=b23.
 
 Picking points P at random (uniformly on the unit hypersphere) and looking at the distribution of minimum of the distances from P to H1 and from P to H2. They're always very small. The largest found is a distance of 0.0762, but they tend to be much closer. The mean distance is about 0.0043.
