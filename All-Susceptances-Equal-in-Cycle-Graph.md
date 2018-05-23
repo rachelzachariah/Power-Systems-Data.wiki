@@ -22,3 +22,15 @@ This means we get a whole infinite family of solutions for this degenerate case!
 NSolve[{(x3*y2-x2*y3)+y2==0,(x2*y3-x3*y2)+(x4*y3-x3*y4)==0,(x3*y4-x4*y3)+y4==0,x2^2+y2^2-1==0,x3^2+y3^2-1==0,x4^2+y4^2-1==0},{x2,x3,x4,y2,y3,y4}]
 
 You can try for yourself e.g. that x_2=c, y_2=s, x_3=-1, y_3=0, x_4=-c, y_4 = -s (for any c^2+s^2=1) leads to infinitely many solutions of the above equations. This will likewise be a problem for any even n. For odd n, the above method should yield that we get the maximum number of solutions. I'll check this for n=5 now, but the tools above should prove the general case.
+
+Actually, my argument for infinitely many real solutions only works for n divisible by 4. 
+Suppose n=6. Then the case of 3 different gives equation u+u+u+1-u+1-u+1-u=0 (mod 2), so 3=0 (mod 2), which never (rather than always) happens!
+From the all equal case, we get 6 solutions.
+From the 1 different case, we get 24 solutions.
+From the 2 different case, we get 30 solutions.
+So overall we do get 60 (real) solutions, as we'd like.
+For general even n, if n is not divisible by 4, we get the same sum as in my last email and it works out to the known maximum.
+For n divisible by 4, we get the infinitely many real solutions.
+
+Say n=2k+1. The case of i different u_j yields equation (n-2i)u = 0, so we get (n-2i) times (n choose i) such solutions.
+The sum from i=0 to k of (n choose i) times (n-2i) yields n!/(k!)^2, so we attain the maximum number of real solutions.
