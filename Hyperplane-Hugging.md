@@ -98,3 +98,10 @@ d < 0.001                      22%
 0.019 < d < 0.020           0.1%
 
 A point far from both hyperplanes is (b01,b12,b23,b03,b13) = (248750222, 341067617, 238, 424186353, 497798846) (and then normalize it to be on the unit hypersphere). This is 0.1594 from H1 and 0.3098 from H2.
+
+
+Hi. As I said yesterday, if I try to creep from one point to another (both in the first "quadrant" with associated octics having 8 real roots) and one point is near b01=b03 and the other near b12=b23, then we seem to end up always at a point close to b01=b03=b12=b23. 
+For instance, if we try to go from [2,7,5,2,4] to [6,1,1,5,6], then I end up (so far) at [4161,4168.1,4184.2,4160.3,5486.4] (I make small decimal offsets so that I never run into a case where the octic vanishes). The normalized point is still about 0.497 from the normalized [6,1,1,5,6] but we've hit a local minimum there. 
+So apparently there are lots of points with 8 real roots close to [1,1,1,1,x]. (What are these points? Which x are possible?) It's hard to find them by search however.
+
+
