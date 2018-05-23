@@ -1,5 +1,7 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/5-bus-distribution)
 
+[Instances of 30 Real Solutions](https://github.com/rachelzachariah/Power-Systems-Data/wiki/C5-Instances-of-30-Real-Solutions)
+
 (Zach, 10/11/2017)
 
 16 : 9312
