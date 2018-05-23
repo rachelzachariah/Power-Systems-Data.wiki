@@ -1,3 +1,3 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki)
 
-[All susceptances equal](https://github.com/rachelzachariah/Power-Systems-Data/wiki/All-susceptances-Equal)
+[All Susceptances Equal in Cycle Graph](https://github.com/rachelzachariah/Power-Systems-Data/wiki/All-susceptances-Equal)
