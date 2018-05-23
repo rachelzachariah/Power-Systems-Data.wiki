@@ -1,1 +1,3 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Hyperplane-Hugging)
+
+What I've found so far is the following. Recall that there are 100 points in the first "quadrant" inside the hypersphere of radius 10, with integer coordinates, of which 50 were found to lie on b01=b03 and 50 to lie on b12=b23. It appears that if I take two points from the same 50, then I gradually do crawl from one to the other. On the other hand, if I pick two points not in the same 50, then they do not reach each other. They go as far as a point with first 4 coordinates almost equal and then can't get any closer. They seem always to end up at least 0.3 away from their target. 
