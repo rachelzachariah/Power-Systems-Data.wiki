@@ -1,3 +1,3 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Polynomials-without-constraints)
 
-Cyclic 4-bus
+[Factored](https://github.com/rachelzachariah/Power-Systems-Data/wiki/C4-Polynomial-Factored)
