@@ -24,11 +24,11 @@ As regards the 3-bus case with/without power, since I made my observation that I
 
 In particular, I took the sextic polynomial in b01,b02,b12,p1, and p2, and saw how often we get 0,2,4,6 real roots and also, setting p1=0,p2=0 (but leaving the b01,b02,b12 the same) whether we get 4 or 6 real roots in that case. The data (obviously without power injection given first):
 
-[4,0]    1609243    37.46%
-[4,2]      536430    12.49%
-[4,4]      821330    19.12%
-[4,6]            137      0.003%
-[6,0]      542700    12.63%
-[6,2]      555817    12.94%
-[6,4]      190595      4.44%
-[6,6]        39733      0.92%
+* [4,0]  1609243  37.46%
+* [4,2]      536430    12.49%
+* [4,4]      821330    19.12%
+* [4,6]      137      0.003%
+* [6,0]      542700    12.63%
+* [6,2]      555817    12.94%
+* [6,4]      190595      4.44%
+* [6,6]        39733      0.92%
