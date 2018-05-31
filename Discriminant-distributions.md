@@ -19,5 +19,20 @@ D>0: 0.674211 %
 
 D<0: 0.325789 %
 
+* K4 (b01=b03, b12=b23)
 
-[C4](https://github.com/rachelzachariah/Power-Systems-Data/wiki/C4-Discriminant-Positive-Negative-Distribution)
+D>0: 0.697940 %
+
+D<0: 0.302060 %
+
+* K4 (b01=b02=b03)
+
+D>0: 0. %
+
+D<0: 0. %
+
+* C5(b01=b04)
+
+D>0: 0. %
+
+D<0: 0. %
