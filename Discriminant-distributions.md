@@ -1,5 +1,4 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Discriminant-Data)
 
-[Case:]()
+[C3](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Discriminant-Distribution-C3)
 
-[Case:]()
