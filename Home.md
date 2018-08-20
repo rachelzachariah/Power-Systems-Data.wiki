@@ -11,3 +11,5 @@ Welcome to the Power-Systems-Data wiki!
 [Worked Cases](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Worked-Cases)
 
 [Examples of Phenomena](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Examples-of-Phenomena)
+
+[References](https://github.com/rachelzachariah/Power-Systems-Data/wiki/References)
