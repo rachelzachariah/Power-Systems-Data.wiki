@@ -23,4 +23,4 @@ Numerical Polynomial Homotopy Approach](https://arxiv.org/pdf/1704.04792.pdf)
 
 [Solution regions in the parameter space of a 3-RRR decoupled robot for a prescribed workspace](https://hal.archives-ouvertes.fr/hal-00687005/document)
 
-[](http://www.mecheng.iisc.ernet.in/~asitava/manip_serial_kin.pdf)
+[Kinematics of Serial Manipulators](http://www.mecheng.iisc.ernet.in/~asitava/manip_serial_kin.pdf)
