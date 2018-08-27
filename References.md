@@ -1,7 +1,7 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki)
 
 [On the Structure of the Inverse Kinematics Map of a Fragment of Protein Backbone](http://ai.stanford.edu/~liugf/proteinIK-12.pdf)
-R.J. Milgram, Guanfeng Liu†, J.C. Latombe
+R.J. Milgram, Guanfeng Liu, J.C. Latombe
 
 [Workspace and joint space analysis of the 3-RPS parallel robot](https://hal.archives-ouvertes.fr/hal-01006614/document)
 Damien Chablat, Ranjan Jha, Fabrice Rouillier, Guillaume Moroz
