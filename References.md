@@ -9,6 +9,7 @@ R.J. Milgram, Guanfeng Liu, J.C. Latombe
 Damien Chablat, Ranjan Jha, Fabrice Rouillier, Guillaume Moroz
 
 [Workspace and Singularity analysis of a Delta like family robot](https://core.ac.uk/download/pdf/47089860.pdf)
+
 Ranjan Jha, Damien Chablat, Fabrice Rouillier, Guillaume Moroz
 
 [Kinematic Analysis of a Novel Parallel 2SPRR+1U Ankle Mechanism in Humanoid Robot](https://www.researchgate.net/publication/325264356_Kinematic_Analysis_of_a_Novel_Parallel_2SPRR1U_Ankle_Mechanism_in_Humanoid_Robot)
