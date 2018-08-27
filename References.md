@@ -22,3 +22,5 @@ Numerical Polynomial Homotopy Approach](https://arxiv.org/pdf/1704.04792.pdf)
 [Geometric Design of Spatial RRR Manipulators Using Interval Analysis](https://pdfs.semanticscholar.org/ec5a/681c69b39d882ef29058bb977fd05e0d553f.pdf)
 
 [Solution regions in the parameter space of a 3-RRR decoupled robot for a prescribed workspace](https://hal.archives-ouvertes.fr/hal-00687005/document)
+
+[](http://www.mecheng.iisc.ernet.in/~asitava/manip_serial_kin.pdf)
