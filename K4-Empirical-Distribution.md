@@ -23,3 +23,14 @@
 14 : 5362
 
 16 : 713
+
+(Julia, 3/30/2020, using Julia homotopy/monodromy algorithm)
+
+1,000,000 trials
+
+0: 228949
+2: 384007 
+4: 326144
+6: 53611
+8: 7286
+10: 3
