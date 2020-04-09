@@ -29,6 +29,7 @@
 
 
 Julia (4/8/20) 1000000 instances took 19475.88 seconds
+
 0: 18191
 
 2 : 59321
