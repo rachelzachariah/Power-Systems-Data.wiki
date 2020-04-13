@@ -39,3 +39,7 @@
 8: 7286
 
 10: 3
+
+(Julia, 4/13/2020, using Julia homotopy/monodromy algorithm, 3681.57 seconds)
+
+(0 => 229007, 1 => 384426, 2 => 326173, 3 => 53074, 4 => 7318, 5 => 2)
