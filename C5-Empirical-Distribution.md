@@ -55,3 +55,7 @@ Nigel (4/24/19) 33,254,406 trials on polynomial
 12:   0.06%
 
 14:   0.03%
+
+Julia (4/14/20, 1,000,000 instances with Julia Homotopy/Monodromy Method 7711.408114 seconds)
+
+(0 => 460744,2 => 136147,4 => 101349,6 => 148105,8 => 128099,10 => 24636,12 => 543,14 => 377)
