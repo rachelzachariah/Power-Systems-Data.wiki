@@ -1,4 +1,5 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
+
 Degree 2: (1000000 instances Mathematica on Math dept server 4/13/20, 4279.31 seconds)
 {0:500511, 2:499489}
 
@@ -7,6 +8,9 @@ Degree 12: (1000000 instances Mathematica on Math dept server 4/13/20, 4891.49 s
 
 Degree 14: (1000000 instances Mathematica on Math dept server 4/13/20, 5515.9 seconds)
 {0:290965, 2:472730, 4:208511, 6:26958, 8:834, 10:2, >=12:0}
+
+C5 Degree 14 (1000000 instances Mathematica on Math dept server 4/13/20, 12378.2 seconds)
+{0:462006, 2:136224, 4:101207, 6:148116, 8:126852, 10:24704, 12:563, 14:327 }
 
 Degree 54: (1000000 instances Mathematica on Math dept server 4/13/20, 7724.69 seconds)
 
