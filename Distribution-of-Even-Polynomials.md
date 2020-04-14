@@ -24,5 +24,8 @@ Degree 220: (1000000 instances Mathematica on Math dept server 4/13/20, 20589.2 
 
 {0: 108387, 2: 304720, 4: 333780, 6: 185082, 8: 56846, 10: 10107, 12: 1015, 14: 62, 16: 1, >=18:0}
 
+Degree 430: (1000000 instances Mathematica on Math dept server 4/13/20, 118584 seconds)
+{0:64988, 2:222911, 4:315769, 6:243517, 8:112778, 10:33029, 12:6206, 14:733, 16:64, 18:64, 20:5,>=22:0}
 
-{Length[Select[list2, #==0&]],Length[Select[list2, #==2&]],Length[Select[list2, #==4&]],Length[Select[list2, #==6&]],Length[Select[list2, #==8&]],Length[Select[list2, #==10&]],Length[Select[list2, #==12&]],Length[Select[list2, #==14&]],Length[Select[list2, #==16&]]}
+
+{Length[Select[list2, #==0&]],Length[Select[list2, #==2&]],Length[Select[list2, #==4&]],Length[Select[list2, #==6&]],Length[Select[list2, #==8&]],Length[Select[list2, #==10&]],Length[Select[list2, #==12&]],Length[Select[list2, #==14&]],Length[Select[list2, #==16&]],Length[Select[list2, #==16&]],Length[Select[list2, #==18&]],Length[Select[list2, #==20&]],Length[Select[list2, #==22&]],Length[Select[list2, #==24&]],Length[Select[list2, #>24&]]}
