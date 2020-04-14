@@ -33,3 +33,6 @@ Julia (3/24/20) 2417 trials with Bertini
 
 60: 1
 
+Julia 4/14/20 1,000,000 trials with Julia Homotopy/Monodromy method 9126.540130 seconds
+
+(0 => 450285,4 => 158345,8 => 91903,2 => 109784,16 => 141339,20 => 46731,24 => 314,28 => 1299)
