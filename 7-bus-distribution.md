@@ -1,3 +1,6 @@
+[Cyclic 7 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Cyclic-7-Bus)
+
+
 **Complete 7 bus:**
 
 (Zach 8/17/2017)
