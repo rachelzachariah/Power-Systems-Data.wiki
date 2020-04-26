@@ -14,3 +14,5 @@ This is the distribution of the remaining 46746
 
 mean = 6.9740298635177345
 
+Here is the distribution of the total number of solutions found for these remaining 46746
+(0 => 13,1 => 2,9 => 1,12 => 1,13 => 1,17 => 1,19 => 1,20 => 4,21 => 3,22 => 6,23 => 13,24 => 7,25 => 4,26 => 10,27 => 19,28 => 53,29 => 178,30 => 434,31 => 409,32 => 961,33 => 351,34 => 579,35 => 1564,36 => 6520,37 => 31524,38 => 4087)
