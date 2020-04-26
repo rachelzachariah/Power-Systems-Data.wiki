@@ -1,5 +1,7 @@
 [back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
 
+[Cyclic 8 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Cyclic-8-bus)
+
 Julia Monodromy Method 4/22/20 2330.874561 seconds
 
 
