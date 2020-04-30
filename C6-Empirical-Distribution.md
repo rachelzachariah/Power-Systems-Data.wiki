@@ -43,7 +43,7 @@ Julia 4/29/20 1,400,000 trials with Julia Homotopy/Monodromy method. Of 1,400,00
 
 with mean 7.9452980744338655
 
-[Parameters that didn't find all solutions]()
+[Parameters that didn't find all solutions](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Bad-parameters-C6)
 
 
 
