@@ -2,6 +2,9 @@
 
 
 Julia 7/7/2020, C10, 1.4 million samples using HomotopyContinuation.jl. Didn't find all solutions 3190 times
+How many solutions it found each time (of 187):
+(0 => 141,1 => 7,139 => 1,140 => 2,143 => 1,147 => 1,148 => 1,158 => 1,168 => 1,172 => 1,173 => 2,175 => 1,178 => 4,179 => 5,180 => 60,181 => 28,182 => 33,183 => 38,184 => 80,185 => 266,186 => 2516)
+
 
 mean(4*reals) = 105.39496
 
