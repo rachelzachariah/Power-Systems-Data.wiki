@@ -15,3 +15,5 @@
 [8 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/8-Bus)
 
 [9 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/9--bus-distributions)
+
+[10 bus](https://github.com/rachelzachariah/Power-Systems-Data/wiki/10-Bus)
