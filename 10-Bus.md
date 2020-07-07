@@ -1,7 +1,7 @@
 [Back](https://github.com/rachelzachariah/Power-Systems-Data/wiki/Empirical-Distributions)
 
 
-Julia 7/7/2020, C10, 1.4 million samples using HomotopyContinuation.jl
+Julia 7/7/2020, C10, 1.4 million samples using HomotopyContinuation.jl. Didn't find all solutions 3190 times
 
 mean(4*reals) = 105.39496
 
