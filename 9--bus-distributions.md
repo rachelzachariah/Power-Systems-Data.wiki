@@ -20,7 +20,7 @@ mean = 52.36481428571429
 
 
 8/12/2020
-Didn't find all solutions 
+Didn't find all solutions 18566 times
 
 
 mean 52.383585714285715
